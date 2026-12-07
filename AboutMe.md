@@ -1,1 +1,1 @@
-I am responsible for: Fizz (Case 1 - Display "Fizz" instead of numbers that are multiples of 3.)
+I am responsible for: Buzz (Case 2 - Display "Buzz" instead of numbers that are multiples of 5.)
